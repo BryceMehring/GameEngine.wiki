@@ -4,4 +4,6 @@ Welcome to the GameEngine wiki!
 
 [Resource File Documentation](wiki/Resource File Documentation)
 
+[Creating a Font](wiki/Creating a Font)
+
 [Supported Image File types](wiki/Supported Image File types)
