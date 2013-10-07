@@ -5,6 +5,6 @@
 
 ==========
 
-In the root directory of the game plugin there should be a folder called plugin: `plugin/GameName/`
+In the root directory of the game plugin there should be a folder called 'plugin': `plugin/GameName/`
 
 `GameName.r` should be within this directory along with all the required resources used by the game
