@@ -7,8 +7,8 @@
 
 In the root directory of the game plugin there should be a folder called plugin:
 
-plugin/<GameName>/
+plugin/GameName/
 
-<GameName>.r should be within this directory
+GameName.r should be within this directory
 
 Within this directory should be the games resource file and all of the resources used by the game.
