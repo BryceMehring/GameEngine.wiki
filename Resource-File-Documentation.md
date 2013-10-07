@@ -1,6 +1,9 @@
 ### Resource file structure:
 
-`resourceType resourceID arg1 arg2 arg3 ...`
+```
+resourceType resourceID arg1 arg2 arg3 
+resourceType resourceID2 arg1 arg2 arg3 ...
+```
 
 ==========
 
