@@ -1,11 +1,12 @@
 ### Resource file structure:
 
-To load a font, specify texture as the resource type and also include the .fnt file along with the image in the same directory. If the .fnt file is found, the texture will be loaded as a font, else the image will be loaded as a texture.
+`resourceType resourceID arg1 arg2 arg3 ...`
 
-In the example below, if `PathToImage/font.png.fnt` exists, then this resource will be loaded as a font.
+==========
 
-```
-texture UniqueStringID PathToImage/img.png 
-texture UniqueStringID2 PathToImage/font.png
-shader UniqueStringID3 PathToShader/VertexShader.vert PathToShader/FragmentShader.frag
-```
+### Resource Types:
+
+* `texture textureStrID textureFileName`
+* `animation animationStrID animationFileName` - animationFileName.txt must exist. This file should only have two numbers in it separated by a space that describe how many tiles are in the animation in the x and y directions: `tileX tileY `
+* `font fontStrID fontFileName` - fontFileName.fnt must exists
+* `shader shaderStrID vertexShaderFile pixelShaderFile`
