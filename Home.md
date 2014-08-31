@@ -7,3 +7,5 @@ Welcome to the GameEngine wiki!
 [Creating a Font](wiki/Creating a Font)
 
 [Supported Image File types](wiki/Supported Image File types)
+
+[Building Dependencies](wiki/Building Dependencies)
