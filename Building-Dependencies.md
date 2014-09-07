@@ -1,4 +1,0 @@
-### GLFW
-```
-cmake -DBUILD_SHARED_LIBS=true -DGLFW_BUILD_EXAMPLES=false -DGLFW_BUILD_TESTS=false .
-```
