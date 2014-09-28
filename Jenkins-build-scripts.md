@@ -13,3 +13,13 @@ cmake -DGLEW_INCLUDE_DIR=/home/ubuntu/github/linux/glew/include -DGLEW_STATIC_LI
 make
 cpack
 ```
+
+Adventure Windows:
+
+```
+cmake -DCMAKE_TOOLCHAIN_FILE=/home/ubuntu/github/win32/glfw/CMake/i686-w64-mingw32.cmake -DGAME_ENGINE_INCLUDE_DIR="../GameEngineWindows" -DGAME_ENGINE_LIB="../GameEngineWindows/bin/libGameEngine.dll" -DGAME_ENGINE_COMMON_LIB="../GameEngineWindows/bin/libcommon.dll" -DGAME_ENGINE_QUADTREE_LIB="../GameEngineWindows/bin/libQuadTree.a" -DGAME_ENGINE_GUI_LIB="../GameEngineWindows/bin/libGUI.a" -DGLM_INCLUDE_DIR=/home/ubuntu/github/glm -DCMAKE_BUILD_TYPE=Release .
+make
+
+mkdir -p ./GameEngine-0.1.1-win32/; mv ./plugin/ ./GameEngine-0.1.1-win32/
+zip -ur /www/downloads/windows/GameEngine-0.1.1-win32.zip ./GameEngine-0.1.1-win32
+```
