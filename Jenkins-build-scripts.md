@@ -9,7 +9,7 @@ cpack
 Linux Game Engine:
 
 ```
-cmake -DGLEW_INCLUDE_DIR=/home/ubuntu/github/linux/glew/include -DGLEW_STATIC_LIBRARY=/home/ubuntu/github/linux/glew/lib/libGLEW.a -DGLFW_INCLUDE_DIR=/home/ubuntu/github/linux/glfw/include -DGLFW_SHARED_LIBRARY=/home/ubuntu/github/linux/glfw/src/libglfw.so -DSTB_IMAGE_INCLUDE_DIR=/home/ubuntu/github/stb -DGLM_INCLUDE_DIR=/home/ubuntu/github/glm -DBUILD_EXAMPLES:bool=true -DBUILD_QUADTREE:bool=true -DBUILD_GUI:bool=true -DENABLE_CPACK:bool=true -DCMAKE_BUILD_TYPE=Release .
+cmake -DGLEW_INCLUDE_DIR=/home/ubuntu/github/linux/glew/include -DGLEW_STATIC_LIBRARY=/home/ubuntu/github/linux/glew/lib/libGLEW.a -DGLFW_INCLUDE_DIR=/home/ubuntu/github/linux/glfw/include -DGLFW_SHARED_LIBRARY=/home/ubuntu/github/linux/glfw/src/libglfw.so -DSTB_IMAGE_INCLUDE_DIR=/home/ubuntu/github/stb -DGLM_INCLUDE_DIR=/home/ubuntu/github/glm -DBUILD_EXAMPLES:bool=true -DBUILD_QUADTREE:bool=true -DENABLE_CPACK:bool=true -DCMAKE_BUILD_TYPE=Release .
 make
 cpack
 ```
