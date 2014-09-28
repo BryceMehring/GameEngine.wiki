@@ -23,3 +23,13 @@ make
 mkdir -p ./GameEngine-0.1.1-win32/; mv ./plugin/ ./GameEngine-0.1.1-win32/
 zip -ur /www/downloads/windows/GameEngine-0.1.1-win32.zip ./GameEngine-0.1.1-win32
 ```
+
+Adventure Linux:
+
+```
+cmake -DGAME_ENGINE_INCLUDE_DIR="../GameEngineLinux" -DGAME_ENGINE_LIB="../GameEngineLinux/bin/libGameEngine.so" -DGAME_ENGINE_COMMON_LIB="../GameEngineLinux/bin/libcommon.so" -DGAME_ENGINE_QUADTREE_LIB="../GameEngineLinux/bin/libQuadTree.a" -DGAME_ENGINE_GUI_LIB="../GameEngineLinux/bin/libGUI.a" -DGLM_INCLUDE_DIR=/home/ubuntu/github/glm -DCMAKE_BUILD_TYPE=Release .
+make
+
+mkdir -p ./GameEngine-0.1.1-Linux/; mv ./plugin/ ./GameEngine-0.1.1-Linux/
+zip -ur /www/downloads/linux/GameEngine-0.1.1-Linux.zip ./GameEngine-0.1.1-Linux
+```
